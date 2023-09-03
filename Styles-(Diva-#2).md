@@ -86,3 +86,15 @@ Prompt: "modern sports car", seed 0. Other settings left at default values. Gene
 
 ### Sticker Designs
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/fe6ed641-58d5-4b01-bf8c-3ecba3a28ec4)
+
+### Vibrant Rim Light
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/8eabbb07-dfc9-4623-927a-dcdebd3ce873)
+
+### Volumetric Lighting
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/d3f7caf6-c78c-47e6-a932-1c69bc300c96)
+
+### Watercolor 2
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/6fc76c5e-f5de-41b4-b679-9b1b56fe30b1)
+
+### Whimsical and Playful
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/3e3cc4ac-a10e-4ba6-88e0-610c895f81de)
