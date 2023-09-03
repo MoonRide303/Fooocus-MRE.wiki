@@ -1,5 +1,3 @@
-# Samplers
-
 Prompt: "photography of a modern sports car", seed 0. Other settings left at default values. Generated using Fooocus-MRE v1.0.45.
 
 Sampler: dpm pp_2m_sde_gpu
