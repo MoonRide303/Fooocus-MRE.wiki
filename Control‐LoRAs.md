@@ -1,5 +1,9 @@
 Control-LoRAs (available in CN tab, as they work as ControlNets) are additional models that can guide image generation process with information acquired from the input. Canny relies on edge detection, Depth uses depth information. Control-LoRAs can work in both normal generation (Text-2-Image), and in Image-2-Image mode (using pixels from input image as starting point for generation).
 
+UI for Control-LoRAs:
+
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/ce430ea0-0995-4067-98dd-cef1d7dc1ab6)
+
 Sample input (quick MS Paint drawing):
 
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/c4527c61-1cf8-491f-b3db-b3998b658244)
