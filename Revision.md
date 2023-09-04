@@ -1,4 +1,4 @@
-Revision is an alternative way of prompting, allowing to use images instead of text as prompts. It can be used supplementary to text prompt, but it won't have big impact, then. It works best when used together "Zero Out Prompt" options. It interpretes images loaded into Revision tab.
+Revision is an alternative way of prompting, allowing to use images instead of text as prompts. It can be used supplementary to text prompt, but it won't have big impact, then. It works best when used with "Zero Out Prompt" options enabled. It interpretes images loaded into Revision tab.
 
 Sample Revision input #1:
 
