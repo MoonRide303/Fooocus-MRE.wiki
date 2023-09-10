@@ -2,7 +2,7 @@ Control-LoRAs (available in CN tab, as they work as ControlNets) are additional 
 
 UI for Control-LoRAs:
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/ce430ea0-0995-4067-98dd-cef1d7dc1ab6)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/14ab4b04-138b-4836-8d4d-015a312ba916)
 
 Sample input (quick MS Paint drawing):
 
@@ -10,22 +10,21 @@ Sample input (quick MS Paint drawing):
 
 Sample output #1 (prompt: "perfect supercar", seed 0, enabled Image-2-Image):
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/7c01d33f-033c-4605-846c-05c26e52151d)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/3ec42441-50a5-4326-83e8-ae7b51e45d9b)
 
 Sample output #2 (same as #1, but also enabled Canny):
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/c0d8f0c2-977d-43e9-9e75-9fb37c739998)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/06438035-ee3d-4afe-b9d8-b2bf54274a31)
 
 Sample output #3 (same as #2, but reduced Canny Strength to 0.2):
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/fe9b48a4-c2ce-42a7-998c-0ceeed94a5bb)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/e77bd898-0f04-4557-a510-03269ad0ed9d)
 
-Sample output #4 (prompt: "perfect supercar", seed 0, resolution 1248x832, disabled Image-2-Image, enabled Canny, Canny Stop 0.5, Canny Strength 1.0):
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/d0c29f3f-e3b9-4ff5-91a7-643fc18c4d7d)
+Sample output #4 (prompt: "perfect supercar", seed 0, resolution 1248x832, disabled Image-2-Image, enabled Canny, Canny Stop 0.5, Canny Strength 1.05):
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/0d838e2f-dc25-402d-b821-43ff1d973ba1)
 
 Sample output #5 (prompt: "perfect supercar", seed 0, resolution 1248x832, disabled Image-2-Image, disabled Canny, enabled Depth, Depth Stop 0.4, Depth Strength 0.8):
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/771b555f-f4d0-444c-8c3a-672c300cc952)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/f4482712-c977-474a-a35d-f4f9ce69ec6a)
 
-Sample output #6 (prompt: "perfect supercar", seed 0, resolution 1248x832, disabled Image-2-Image, enabled Canny, Canny Stop 0.3, Canny Strength 0.5, enabled Depth, Depth Stop 0.3, Depth Strength 0.5):
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/60d9cfe0-fb5b-46f9-8265-c7364888676e)
-
+Sample output #6 (prompt: "perfect supercar", seed 0, resolution 1248x832, disabled Image-2-Image, enabled Canny, Canny Stop 0.25, Canny Strength 0.5, enabled Depth, Depth Stop 0.25, Depth Strength 0.5):
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/47b4d61a-2012-44e3-a146-ec11756ae0e0)
