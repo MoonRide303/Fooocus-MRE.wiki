@@ -2,7 +2,7 @@ Control-LoRAs (available in CN tab, as they work as ControlNets) are additional 
 
 UI for Control-LoRAs:
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/14ab4b04-138b-4836-8d4d-015a312ba916)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/8ed7c450-20c5-4aac-8b30-a474a4b9a4a5)
 
 Sample input (quick MS Paint drawing):
 
