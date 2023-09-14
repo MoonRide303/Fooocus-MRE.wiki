@@ -1,4 +1,4 @@
-Starting with Fooocus-MRE v2.0.12 Image-2-Image mode can be used for upscaling. Just please mind higher resolutions will require more VRAM.
+Starting with Fooocus-MRE v2.0.12 Image-2-Image mode can be used for upscaling. Just please mind higher resolutions will require more VRAM. Supported output resolutions are between 1 MP (native SDXL) and 4 MP (SDXL context size is 2048).
 
 Sample input (generated in v2.0.12, prompt: "modern sports car", seed 0, resolution 1152×896):
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/d1327c84-c48d-49d6-9a53-803536c963c1)
