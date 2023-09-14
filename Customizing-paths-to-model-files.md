@@ -1,4 +1,4 @@
-Model files are pretty big, so in order to save some disk aspace I've added possibility to read those files from custom location in Fooocuse-MRE. To make it work you need to do 3 things:
+Model files are pretty big, so in order to save some disk space I've added possibility to read those files from custom location in Fooocuse-MRE. To make it work you need to do 3 things:
 1. Copy `paths-example.json` template to `paths.json`.
 2. Edit `paths.json` and enter proper paths to your model files.
 3. Use `/` as folder separator (*nix / Python way), even in you're using Windows.
