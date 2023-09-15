@@ -1,6 +1,6 @@
 Prompt: "photography of a modern sports car", seed 0. Other settings left at default values. Generated using Fooocus-MRE v1.0.45.
 
-### dpm pp_2m_sde_gpu
+### dpm_pp_2m_sde_gpu
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/f2d3ebeb-f6f3-4638-bca2-8aee50e0dc96)
 
 ### dpmpp_3m_sde_gpu
