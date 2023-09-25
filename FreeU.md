@@ -1,6 +1,6 @@
 FreeU is a method allowing to re-weight contributions from the U-Net skip connections and backbone feature maps, potentially improving generated image quality. Details are described on [FreeU project page](https://chenyangsi.top/FreeU/). It allows you to create both punchy, as well as toned down images, depending on parameter values - see examples below.
 
-Prompt: "modern sports car", seed 0. Other settings left at default values. Generated using Fooocus-MRE v2.0.78.1.
+Prompt: "modern sports car", seed 0. Other settings left at default values. Generated using Fooocus-MRE v2.0.78.2.
 
 FreeU disabled:
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/da5b9fce-063e-4194-9381-b60a3dc47214)
