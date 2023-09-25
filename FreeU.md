@@ -17,4 +17,5 @@ FreeU enabled (b1 1.01, b2 1.02, s1 1.1, s2 3.0):
 FreeU enabled (b1 1.01, b2 1.02, s1 0.9, s2 0.0):
 ![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/6f831478-c505-4732-bda6-a8838a7d5b4a)
 
-
+FreeU enabled (b1 1.1, b2 1.01, s1 0.0, s2 0.9):
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/a467a493-a00b-4131-893e-f92888b53659)
