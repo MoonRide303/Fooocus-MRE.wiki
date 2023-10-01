@@ -6,4 +6,4 @@ Philosophy behind the original Fooocus was to keep it simple as possible - so it
 
 I liked the philosophy of Fooocus (as well as picking Comfy as backend), but I also missed few essential (from my perspective) features - like basic sampler and scheduler settings, being able to save & load prompt information in the image, or img2img mode. I wanted to have nice and simple UI, but not completely stripped of functionality I often use myself as a prompter. lllyasviel didn't want to have more advanced features to be included in vanilla Fooocus, so... I decided to add them in my own fork, and try to achieve more balanced approach there - and that's the genesis of Fooocus-MRE :).
 
-![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/761197d3-149c-4267-b8ea-d1bc1c29d524)
+![image](https://github.com/MoonRide303/Fooocus-MRE/assets/130458190/2de881a4-d876-41f7-ac59-44c295b90b5c)
